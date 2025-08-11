@@ -1,8 +1,9 @@
+import Index from "./page";
 
 
 function App() {
   return (
-    <section></section>
+    <section><Index></Index></section>
   );
 }
 
